@@ -46,6 +46,6 @@
 
 ------
 [home.bedinski.workers.dev](https://home.bedinski.workers.dev/).<br/>
-contact: [discord: @Bedinski.](https://discord.com/users/476829827920560148)*
+contact: [discord: @Bedinski.](https://discord.com/users/476829827920560148)
 
 \* Reaching out on Discord? I don't accept random friend requests - send a message directly first and please remember [nohello.net](https://nohello.net/en/)
