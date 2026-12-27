@@ -11,6 +11,8 @@
 [![TypeScript Badge](https://img.shields.io/badge/typescript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![JavaScript Badge](https://img.shields.io/badge/javascript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://wikipedia.org/wiki/JavaScript)
 [![Python Badge](https://img.shields.io/badge/python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![Lua Badge](https://img.shields.io/badge/lua-2C2D72?style=flat&logo=lua&logoColor=white)](https://www.lua.org/)
+[![Luau Badge](https://img.shields.io/badge/luau-00A2FF?style=flat&logo=luau&logoColor=white)](https://luau.org/)
 [![SQL Badge](https://img.shields.io/badge/sql-4479A1?style=flat)](https://wikipedia.org/wiki/SQL)
 
 ### Web-stack
