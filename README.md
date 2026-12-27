@@ -2,6 +2,8 @@
 
 👋 just someone on the internet.<br/>
 
+view my full portfolio here: [bedinski.com](https://bedinski.com).<br/>
+
 <details>
   <summary>more details about me</summary>
 
@@ -47,7 +49,7 @@
 </details>
 
 ------
-[bedinski.com](https://bedinski.com).<br/>
+view my full portfolio here: [bedinski.com](https://bedinski.com).<br/>
 contact: [discord: @Bedinski.](https://discord.com/users/476829827920560148) . email: hello [at] bedinski.com
 
 \* Reaching out on Discord? I don't accept random friend requests - send a message directly first and please remember [nohello.net](https://nohello.net/en/)
