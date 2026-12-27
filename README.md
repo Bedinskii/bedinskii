@@ -1,4 +1,4 @@
-<img src=".github/assets/banner.jpg" />
+<img src=".github/assets/banner.gif" />
 
 👋 just someone on the internet.<br/>
 
