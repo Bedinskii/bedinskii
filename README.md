@@ -2,8 +2,6 @@
 
 👋 just someone on the internet.<br/>
 
-view my full portfolio here: [bedinski.com](https://bedinski.com).<br/>
-
 <details>
   <summary>more details about me</summary>
 
